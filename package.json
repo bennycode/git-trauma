@@ -6,7 +6,7 @@
     "url": "https://github.com/bennycode/git-trauma/issues"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.0.1",
+    "@inquirer/prompts": "^10.0.3",
     "rimraf": "^6.0.1",
     "simple-git": "^4.0.2"
   },
